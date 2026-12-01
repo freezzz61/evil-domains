@@ -1,6 +1,6 @@
 # evil-domains — source comparison
 
-Generated: 2026-11-29T11:59:36.526002+00:00
+Generated: 2026-12-01T21:09:49.265838+00:00
 
 ## Source statistics
 
@@ -10,9 +10,9 @@ Generated: 2026-11-29T11:59:36.526002+00:00
 | itdog | 1,247 |
 | refilter | 79,263 |
 | roscomvpn | 772 |
-| runetfreedom_antifilter_all | 1,841,669 |
+| runetfreedom_antifilter_all | 1,842,172 |
 | runetfreedom_ru_blocked | 79,391 |
-| russiafancylists_blacklist | 1,859,485 |
+| russiafancylists_blacklist | 1,859,988 |
 | russiafancylists_geoblock | 1,514 |
 
 ## Unique domains
@@ -34,25 +34,25 @@ Generated: 2026-11-29T11:59:36.526002+00:00
 |---|---|---:|---:|---:|---:|
 | itdog | roscomvpn | 322 | 925 | 450 | 18.97% |
 | itdog | runetfreedom_ru_blocked | 573 | 674 | 78,818 | 0.72% |
-| itdog | runetfreedom_antifilter_all | 423 | 824 | 1,841,246 | 0.02% |
+| itdog | runetfreedom_antifilter_all | 423 | 824 | 1,841,749 | 0.02% |
 | itdog | refilter | 550 | 697 | 78,713 | 0.69% |
-| itdog | russiafancylists_blacklist | 651 | 596 | 1,858,834 | 0.03% |
+| itdog | russiafancylists_blacklist | 651 | 596 | 1,859,337 | 0.03% |
 | itdog | evil_domains | 1,247 | 0 | 450 | 73.48% |
 | roscomvpn | runetfreedom_ru_blocked | 128 | 644 | 79,263 | 0.16% |
-| roscomvpn | runetfreedom_antifilter_all | 18 | 754 | 1,841,651 | 0.0% |
+| roscomvpn | runetfreedom_antifilter_all | 18 | 754 | 1,842,154 | 0.0% |
 | roscomvpn | refilter | 119 | 653 | 79,144 | 0.15% |
-| roscomvpn | russiafancylists_blacklist | 130 | 642 | 1,859,355 | 0.01% |
+| roscomvpn | russiafancylists_blacklist | 130 | 642 | 1,859,858 | 0.01% |
 | roscomvpn | evil_domains | 772 | 0 | 925 | 45.49% |
-| runetfreedom_ru_blocked | runetfreedom_antifilter_all | 75,804 | 3,587 | 1,765,865 | 4.11% |
+| runetfreedom_ru_blocked | runetfreedom_antifilter_all | 75,804 | 3,587 | 1,766,368 | 4.11% |
 | runetfreedom_ru_blocked | refilter | 79,263 | 128 | 0 | 99.84% |
-| runetfreedom_ru_blocked | russiafancylists_blacklist | 79,391 | 0 | 1,780,094 | 4.27% |
+| runetfreedom_ru_blocked | russiafancylists_blacklist | 79,391 | 0 | 1,780,597 | 4.27% |
 | runetfreedom_ru_blocked | evil_domains | 621 | 78,770 | 1,076 | 0.77% |
-| runetfreedom_antifilter_all | refilter | 75,780 | 1,765,889 | 3,483 | 4.11% |
-| runetfreedom_antifilter_all | russiafancylists_blacklist | 1,841,669 | 0 | 17,816 | 99.04% |
-| runetfreedom_antifilter_all | evil_domains | 429 | 1,841,240 | 1,268 | 0.02% |
-| refilter | russiafancylists_blacklist | 79,263 | 0 | 1,780,222 | 4.26% |
+| runetfreedom_antifilter_all | refilter | 75,780 | 1,766,392 | 3,483 | 4.11% |
+| runetfreedom_antifilter_all | russiafancylists_blacklist | 1,842,172 | 0 | 17,816 | 99.04% |
+| runetfreedom_antifilter_all | evil_domains | 429 | 1,841,743 | 1,268 | 0.02% |
+| refilter | russiafancylists_blacklist | 79,263 | 0 | 1,780,725 | 4.26% |
 | refilter | evil_domains | 597 | 78,666 | 1,100 | 0.74% |
-| russiafancylists_blacklist | evil_domains | 699 | 1,858,786 | 998 | 0.04% |
+| russiafancylists_blacklist | evil_domains | 699 | 1,859,289 | 998 | 0.04% |
 
 Note: sources may overlap or use different collection criteria.
 Derived lists are not necessarily independent sources.
