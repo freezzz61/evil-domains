@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T02:22:53.161224+00:00",
+  "generated_at": "2026-12-04T04:20:41.838108+00:00",
   "total_domains": 1697,
   "itdog_domains": 1247,
   "roscomvpn_domains": 772,
-  "runetfreedom_ru_blocked_domains": 79391,
+  "runetfreedom_ru_blocked_domains": 79392,
   "itdog_ipv4_cidrs": 116,
   "itdog_ipv4_subnet_sources": [
     "telegram.lst",
