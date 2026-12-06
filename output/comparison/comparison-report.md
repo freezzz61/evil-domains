@@ -1,6 +1,6 @@
 # evil-domains — source comparison
 
-Generated: 2026-12-05T12:01:03.561674+00:00
+Generated: 2026-12-06T11:58:12.188924+00:00
 
 ## Source statistics
 
