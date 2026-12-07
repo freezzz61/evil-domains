@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T11:58:12.188924+00:00",
+  "generated_at": "2026-12-07T13:32:13.482619+00:00",
   "sources": {
     "evil_domains": 1697,
     "itdog": 1247,
     "refilter": 79263,
     "roscomvpn": 772,
-    "runetfreedom_antifilter_all": 1870156,
+    "runetfreedom_antifilter_all": 1870175,
     "runetfreedom_ru_blocked": 79392,
-    "russiafancylists_blacklist": 1888019,
+    "russiafancylists_blacklist": 1888038,
     "russiafancylists_geoblock": 1514
   },
   "unique_domains": {
@@ -49,10 +49,10 @@
       "source_a": "itdog",
       "source_b": "runetfreedom_antifilter_all",
       "domains_a": 1247,
-      "domains_b": 1870156,
+      "domains_b": 1870175,
       "intersection": 423,
       "only_a": 824,
-      "only_b": 1869733,
+      "only_b": 1869752,
       "jaccard_percent": 0.02
     },
     {
@@ -71,10 +71,10 @@
       "source_a": "itdog",
       "source_b": "russiafancylists_blacklist",
       "domains_a": 1247,
-      "domains_b": 1888019,
+      "domains_b": 1888038,
       "intersection": 651,
       "only_a": 596,
-      "only_b": 1887368,
+      "only_b": 1887387,
       "jaccard_percent": 0.03
     },
     {
@@ -104,10 +104,10 @@
       "source_a": "roscomvpn",
       "source_b": "runetfreedom_antifilter_all",
       "domains_a": 772,
-      "domains_b": 1870156,
+      "domains_b": 1870175,
       "intersection": 18,
       "only_a": 754,
-      "only_b": 1870138,
+      "only_b": 1870157,
       "jaccard_percent": 0.0
     },
     {
@@ -126,10 +126,10 @@
       "source_a": "roscomvpn",
       "source_b": "russiafancylists_blacklist",
       "domains_a": 772,
-      "domains_b": 1888019,
+      "domains_b": 1888038,
       "intersection": 130,
       "only_a": 642,
-      "only_b": 1887889,
+      "only_b": 1887908,
       "jaccard_percent": 0.01
     },
     {
@@ -148,10 +148,10 @@
       "source_a": "runetfreedom_ru_blocked",
       "source_b": "runetfreedom_antifilter_all",
       "domains_a": 79392,
-      "domains_b": 1870156,
+      "domains_b": 1870175,
       "intersection": 75806,
       "only_a": 3586,
-      "only_b": 1794350,
+      "only_b": 1794369,
       "jaccard_percent": 4.05
     },
     {
@@ -170,10 +170,10 @@
       "source_a": "runetfreedom_ru_blocked",
       "source_b": "russiafancylists_blacklist",
       "domains_a": 79392,
-      "domains_b": 1888019,
+      "domains_b": 1888038,
       "intersection": 79392,
       "only_a": 0,
-      "only_b": 1808627,
+      "only_b": 1808646,
       "jaccard_percent": 4.21
     },
     {
@@ -191,10 +191,10 @@
       "group": "rkn",
       "source_a": "runetfreedom_antifilter_all",
       "source_b": "refilter",
-      "domains_a": 1870156,
+      "domains_a": 1870175,
       "domains_b": 79263,
       "intersection": 75781,
-      "only_a": 1794375,
+      "only_a": 1794394,
       "only_b": 3482,
       "jaccard_percent": 4.04
     },
@@ -202,9 +202,9 @@
       "group": "rkn",
       "source_a": "runetfreedom_antifilter_all",
       "source_b": "russiafancylists_blacklist",
-      "domains_a": 1870156,
-      "domains_b": 1888019,
-      "intersection": 1870156,
+      "domains_a": 1870175,
+      "domains_b": 1888038,
+      "intersection": 1870175,
       "only_a": 0,
       "only_b": 17863,
       "jaccard_percent": 99.05
@@ -213,10 +213,10 @@
       "group": "rkn",
       "source_a": "runetfreedom_antifilter_all",
       "source_b": "evil_domains",
-      "domains_a": 1870156,
+      "domains_a": 1870175,
       "domains_b": 1697,
       "intersection": 429,
-      "only_a": 1869727,
+      "only_a": 1869746,
       "only_b": 1268,
       "jaccard_percent": 0.02
     },
@@ -225,10 +225,10 @@
       "source_a": "refilter",
       "source_b": "russiafancylists_blacklist",
       "domains_a": 79263,
-      "domains_b": 1888019,
+      "domains_b": 1888038,
       "intersection": 79263,
       "only_a": 0,
-      "only_b": 1808756,
+      "only_b": 1808775,
       "jaccard_percent": 4.2
     },
     {
@@ -246,10 +246,10 @@
       "group": "rkn",
       "source_a": "russiafancylists_blacklist",
       "source_b": "evil_domains",
-      "domains_a": 1888019,
+      "domains_a": 1888038,
       "domains_b": 1697,
       "intersection": 699,
-      "only_a": 1887320,
+      "only_a": 1887339,
       "only_b": 998,
       "jaccard_percent": 0.04
     }
