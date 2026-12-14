@@ -1376,7 +1376,6 @@ domain:tutanota.com
 domain:tvn24.pl
 domain:typing.com
 domain:uaudio.com
-domain:ubi.com
 domain:ubnt.com
 domain:uizard.io
 domain:ultimaker.com
