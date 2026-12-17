@@ -10,6 +10,7 @@ domain:a-vrv.akamaized.net
 domain:a.claude.ai
 domain:aave.com
 domain:ab.chatgpt.com
+domain:abb.com
 domain:abercrombie.com
 domain:account.jetbrains.com
 domain:account.mongodb.com
@@ -29,6 +30,7 @@ domain:adidas.com
 domain:adobe.com
 domain:adobe.io
 domain:adobe.net
+domain:ads.reddit.com
 domain:adtran.com
 domain:advantech.com
 domain:advdownload.advantech.com
@@ -78,6 +80,7 @@ domain:ap-gew1.spotify.com
 domain:ap-gew4.spotify.com
 domain:ap-guc3.spotify.com
 domain:ap-gue1.spotify.com
+domain:ap-southeast-2-cf.nvprod.snapgametech.com
 domain:ap-sto3.spotify.com
 domain:ap.spotify.com
 domain:api-free.deepl.com
@@ -100,9 +103,11 @@ domain:api.tidal.com
 domain:api.trae.ai
 domain:api.us.elevenlabs.io
 domain:api16-normal-alisg.mchost.guru
+domain:api2.cursor.sh
 domain:apiary.io
 domain:aplawrence.com
 domain:app.ahrefs.com
+domain:app.amplitude.com
 domain:app.augmentcode.com
 domain:app.deepsource.com
 domain:app.langdock.com
@@ -133,6 +138,7 @@ domain:auth.deepl.com
 domain:auth.grazie.ai
 domain:auth.hpe.com
 domain:auth.openai.com
+domain:auth.sharefile.io
 domain:auth.spotify.com
 domain:auth.tidal.com
 domain:auth0.openai.com
@@ -181,6 +187,7 @@ domain:bosch.com
 domain:bosch.de
 domain:boschaftermarket.com
 domain:boschautoparts.com
+domain:boschdiagnostics.com
 domain:bradyid.com
 domain:brave.com
 domain:brawlstarsgame.com
@@ -222,6 +229,7 @@ domain:cesium.com
 domain:cgtrader.com
 domain:chainreactioncycles.com
 domain:chaos.com
+domain:charge-test.com
 domain:chat.com
 domain:chat.groq.com
 domain:chat.openai.com
@@ -304,6 +312,7 @@ domain:cuny.edu
 domain:cursor-cdn.com
 domain:cursor.sh
 domain:cursorapi.com
+domain:customer.io
 domain:cvedetails.com
 domain:cxstudio.clarabridge.net
 domain:cybersecurity-help.cz
@@ -328,6 +337,7 @@ domain:deepl.com
 domain:deepsource.com
 domain:deepsource.io
 domain:deezer.com
+domain:defense.gov
 domain:dell.com
 domain:dellcdn.com
 domain:delltechnologies.com
@@ -356,6 +366,7 @@ domain:disneyplus.com
 domain:dl.appstreaming.autodesk.com
 domain:dl.dell.com
 domain:dl.grafana.com
+domain:dl.sharefile.com
 domain:dnb.com
 domain:dns.malw.link
 domain:docker.io
@@ -473,6 +484,7 @@ domain:expandrive.com
 domain:experimentation-grpc.deepl.com
 domain:experimentation.deepl.com
 domain:extensions.sketchup.com
+domain:extra-awards.com
 domain:extremetech.com
 domain:f00.esfr.pl
 domain:f1.com
@@ -503,7 +515,9 @@ domain:flow.google.com
 domain:fls.guru
 domain:fluke.com
 domain:flukenetworks.com
+domain:fly.customer.io
 domain:flyertalk.com
+domain:fncstatic.com
 domain:footballapi.pulselive.com
 domain:force-user-content.com
 domain:force.com
@@ -551,6 +565,7 @@ domain:game.mocogame.com
 domain:game.squadbustersgame.com
 domain:game8.co
 domain:gamea.clashofclans.com
+domain:gameloft.com
 domain:gamestop.com
 domain:gaming.amazon.com
 domain:gateway.pinata.cloud
@@ -573,6 +588,7 @@ domain:ghostrc.game.idtech.services
 domain:gitlab.com
 domain:gllto.glpals.com
 domain:global.fncstatic.com
+domain:global.platform.seconddinnertech.com
 domain:glpals.com
 domain:gmplib.org
 domain:gmu.edu
@@ -859,6 +875,7 @@ domain:lenso.ai
 domain:letyshops.com
 domain:lgeapi.com
 domain:lgthinq.com
+domain:lib.rs
 domain:lidarr.audio
 domain:lifehacker.com
 domain:lightburnsoftware.com
@@ -1035,6 +1052,7 @@ domain:octopart.com
 domain:octopus.do
 domain:octostatic.com
 domain:oculus.com
+domain:omnetpp.org
 domain:omnissa.com
 domain:omniverse-launcher-win.exe
 domain:omv-extras.org
@@ -1107,6 +1125,7 @@ domain:pluralsight.com
 domain:pny.com
 domain:podz-content.spotifycdn.com
 domain:policy.dns
+domain:porsche.com
 domain:posthog.com
 domain:powertoolsuk.co.uk
 domain:premierleague.com
@@ -1226,6 +1245,7 @@ domain:shield.deepl.com
 domain:shiksha.com
 domain:shinyhardware.co.uk
 domain:shop.gameloft.com
+domain:shop.marvelsnap.com
 domain:shopee.co.id
 domain:shopee.tw
 domain:shouldianswer.net
