@@ -754,8 +754,6 @@ domain:sex.xn----btbtajwgfdlehbao.xn--p1ai
 domain:sexx.xn----btbtajwgfdlehbao.xn--p1ai
 domain:sexxx.xn----btbtajwgfdlehbao.xn--p1ai
 domain:shop.xn----dtbjjuo0a6h.xn--p1ai
-domain:shop54.znaniyamarket.com
-domain:shop76.znaniyamarket.com
 domain:site.xn----7sbckgukdcd3bza3ak.xn--p1ai
 domain:sitemaps.xn----7sbbas7adbh1ak4hek1gg.xn--p1ai
 domain:slot.xn--80ahdutrh5b4d.xn--p1ai
@@ -798,7 +796,6 @@ domain:topdesyat.xn----7sbckgukdcd3bza3ak.xn--p1ai
 domain:topru10.xn----7sbckgukdcd3bza3ak.xn--p1ai
 domain:tpjrcm3a.xn----dtbjjuo0a6h.xn--p1ai
 domain:transparencia.xn--b1agjiunjt.xn--p1ai
-domain:tubeplay.ru
 domain:tuni.xn---2-7kcc8a1bu1bw.xn--p1ai
 domain:turktu.xn----7sbh6atacjjdlg.xn--p1ai
 domain:tuvag.xn--h1amchhh3a.xn--p1ai
@@ -1788,6 +1785,7 @@ domain:xn-----7kcbbj8cbgmjld6b0d.xn--p1ai
 domain:xn-----7kcbbxbl0bfhrco2ise.xn--p1ai
 domain:xn-----7kcbbyprcsjndjwpr4ndg.xn--p1ai
 domain:xn-----7kcbddccz3amfikmg0abhg0dks4q.xn--p1ai
+domain:xn-----7kcbehp9bwembxfkdckb.xn--p1ai
 domain:xn-----7kcbejhffavellohl4acmjbo7chdxc0jwg.xn--p1ai
 domain:xn-----7kcbff7byagfjgb7aoah0q.xn--p1ai
 domain:xn-----7kcbfmlbvbfpg9btcydyijr1d4b7f.xn--p1ai
@@ -4651,6 +4649,7 @@ domain:xn----8sbafc7ahgwuycei8q.xn--p1ai
 domain:xn----8sbafckf8b7a4ahe8b.xn--p1ai
 domain:xn----8sbafckzbwc8aeuuhi4f.xn--p1ai
 domain:xn----8sbafclzu9af4b.xn--p1ai
+domain:xn----8sbafcp2biexb2as9f.xn--p1ai
 domain:xn----8sbafcpaa2doagbjccrd1as8pla.xn--p1ai
 domain:xn----8sbafd5ebchfi3c.xn--p1ai
 domain:xn----8sbafdhia0a1dhsems.xn--p1ai
@@ -5557,6 +5556,7 @@ domain:xn----9sbdmbqpetf4ab0b4ftb0bf.xn--p1ai
 domain:xn----9sbdnjehddxfmxs9a3i.xn--p1ai
 domain:xn----9sbdnsixbcjfggyd.xn--p1ai
 domain:xn----9sbdzmrbmglidj8h.xn--p1ai
+domain:xn----9sbe0atiakfjl5hc.xn--p1ai
 domain:xn----9sbe4aepbcmcq.xn--p1ai
 domain:xn----9sbe7bcbcbalinaf.xn--p1ai
 domain:xn----9sbeaihu4byef.xn--p1ai
@@ -5624,6 +5624,7 @@ domain:xn----9sbmabsiicuddu3a5lep.xn--p1ai
 domain:xn----9sbmbnb2ahcxelnel.xn--p1ai
 domain:xn----9sbmj2afc2a7h.xn--p1ai
 domain:xn----9sbmjyhgujm.xn--p1ai
+domain:xn----9sbn6ccbms.xn--p1acf
 domain:xn----9sbnbl3cbhbs.xn--p1ai
 domain:xn----9sbndqa1aes4a3a2e.xn--p1ai
 domain:xn----9sbnhdagbdez9c5a.xn--p1ai
@@ -6991,6 +6992,7 @@ domain:xn---3-6kcpbevih3edh.xn--p1ai
 domain:xn---3-7kcawbnzegql4a.xyz
 domain:xn---3-7kcctbbp2adiqmj0a2a.xyz
 domain:xn---3-glcujrfbe3a2fyb.xn--p1ai
+domain:xn---3-jlca4bjcm.xn--p1ai
 domain:xn---3-klcwemfdwh6e9a.xn--p1ai
 domain:xn---3-mlclgj2f.xn--p1ai
 domain:xn---3-nlclgciv0f.xn--p1ai
@@ -7137,6 +7139,7 @@ domain:xn---66-5cdksbymf3b9aa2gtc.xn--p1ai
 domain:xn---66-6cdal6dfsdro7m.xn--p1ai
 domain:xn---66-qddohl3g.xn--p1ai
 domain:xn---664425-1fgas3g3b0a0an0n.xn--p1ai
+domain:xn---67-qdd5akhjtd8azi.xn--p1ai
 domain:xn---68-5cd3cgu2f.xn--p1ai
 domain:xn---69-5cdb9bdargnmxj5agk6t.xn--p1ai
 domain:xn---69-iddyamitb.xn--p1ai
@@ -9111,6 +9114,7 @@ domain:xn--80aa6acmqdpq.xn--p1ai
 domain:xn--80aa6aduci8e.xn--p1ai
 domain:xn--80aa6afyd.xn--p1ai
 domain:xn--80aa6ajve9f.xn--c1avg
+domain:xn--80aa6aqggn.xn--p1ai
 domain:xn--80aa7abgdnw3g4b.xn--p1ai
 domain:xn--80aa7ablfiq4c.xn--p1ai
 domain:xn--80aa7akeaido.xn--p1ai
@@ -9532,6 +9536,7 @@ domain:xn--80aaapd5bdmdrjj3a.xn--p1ai
 domain:xn--80aaapdbpdgddebeegg2adacibeelb2aturpix2if7p4a.xn--p1ai
 domain:xn--80aaapeunskvim3d9a8fch.xn--p1ai
 domain:xn--80aaapf0bbzbv.xn--p1ai
+domain:xn--80aaapfgifdmri2vka.xn--p1ai
 domain:xn--80aaapfsbkvc5a2b7ld.xn--p1ai
 domain:xn--80aaapfskeq.xn--p1ai
 domain:xn--80aaapmjli6hi.xn--p1ai
@@ -9862,6 +9867,7 @@ domain:xn--80aaembqhg8aumfcjacb1f.xn--p1ai
 domain:xn--80aaembseuesvffbpf2n.xn--p1ai
 domain:xn--80aaemcxzdirt9b3d.xn--p1ai
 domain:xn--80aaemfth.xn--p1ai
+domain:xn--80aaemkdfr2aoxeis6c5c.xn--p1ai
 domain:xn--80aaemknsd4a6m.xn--p1ai
 domain:xn--80aaemlsej4bmo1h2b.xn--p1ai
 domain:xn--80aaemn5asjjdb3etd.xn--p1ai
@@ -11840,6 +11846,7 @@ domain:xn--80aiqygm.xn--p1ai
 domain:xn--80airaum2f.su
 domain:xn--80airdqbv.xn--p1ai
 domain:xn--80aiwciblhj2i.xn--p1ai
+domain:xn--80aiyfaxa.xn--p1ai
 domain:xn--80aiyhig.xn--p1ai
 domain:xn--80aizddn.xn--p1ai
 domain:xn--80aj0adl3cvbb.xn--p1ai
@@ -12582,6 +12589,7 @@ domain:xn--90ackjizboff.xn--p1ai
 domain:xn--90acrdcibvbdk7hzbf.xn--p1ai
 domain:xn--90acrudcl3j.xn--p1acf
 domain:xn--90acsqg7e9a.xn--p1ai
+domain:xn--90acxocdqdm.xn--p1ai
 domain:xn--90ad0ar3a.xn--p1ai
 domain:xn--90ad0bd.xn--p1ai
 domain:xn--90ad1ahegdx6g.xn--p1ai
@@ -13488,6 +13496,7 @@ domain:xn--c1adibbrclzil3f.xn--p1ai
 domain:xn--c1adicgtdedq.xn--p1ai
 domain:xn--c1adjdhglklw3e.xn--p1ai
 domain:xn--c1adk0bf7d.xn--p1ai
+domain:xn--c1adkambfihbcf1b.xn--p1ai
 domain:xn--c1adkazhibpe9c.xn--p1ai
 domain:xn--c1adkfagrhv.xn--p1ai
 domain:xn--c1adkfasse8iza.xn--p1ai
@@ -14065,6 +14074,7 @@ domain:xn--e1akbdjbbhefgu.xn--p1ai
 domain:xn--e1akbgfenp9gh.xn--p1ai
 domain:xn--e1akbize.xn--p1ai
 domain:xn--e1akblabdz2c.xn--p1ai
+domain:xn--e1akcaoesb7i.xn--80adxhks
 domain:xn--e1akcmchefm.xn--p1ai
 domain:xn--e1akdgpckdhcy4ej.xn--p1ai
 domain:xn--e1akdmlgeai.xn--p1ai
