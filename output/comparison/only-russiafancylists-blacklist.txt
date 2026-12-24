@@ -6910,6 +6910,7 @@ domain:xn---2024-swe2awcksy7cyg.xn--p1ai
 domain:xn---2025-hxenzj.xn--p1ai
 domain:xn---2025-hxevi3ewdj.xn--p1ai
 domain:xn---2026-3vebnc4a2a3a0cdolfd9dwb1o.xn--p1ai
+domain:xn---2026-4venojc5cevplfqsd7ar4p.xn--p1ai
 domain:xn---2026-sweh3bslh6cj0j.xn--p1ai
 domain:xn---2030-3ve8aze.xn--p1ai
 domain:xn---2030-bwe0hj7au5h.xn--p1ai
