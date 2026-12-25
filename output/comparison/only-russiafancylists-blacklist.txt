@@ -679,7 +679,6 @@ domain:ru.xn--80apfnf6b.cam
 domain:ru.xn--80apfnf6b.com
 domain:ru.xn--90aavmfi7b1d.xyz
 domain:ru.xn--d1aihcfio7a7di.cam
-domain:ru.xn--d1aihcfio7a7di.link
 domain:ru.xn--h1aaecng2a.com
 domain:ru.xn--h1adhdfa1a.top
 domain:ru1.lordfilm1.xn--6frz82g
@@ -1695,6 +1694,7 @@ domain:xn-----6kckovjgcokddaebsihgre7r.xn--p1ai
 domain:xn-----6kckovkfcokdfbbbspgqe1nob.xn--p1ai
 domain:xn-----6kclbgbgp0bfg5aeoo0k9c4b.xn--p1ai
 domain:xn-----6kcljtbc6caaobdoq4e1i.xn--p1ai
+domain:xn-----6kcmrggbn8a9h.xn--p1ai
 domain:xn-----6kcnhdjomgf0bwyl.xn--p1ai
 domain:xn-----6kcniatbcbqi5cxaahcp2aevn3b2h.xn--p1ai
 domain:xn-----6kcnktcn9cied.xn--p1ai
@@ -2771,6 +2771,7 @@ domain:xn----7sbabwu5azadjlp.xn--p1ai
 domain:xn----7sbabwublobf8blcm0d5j.xn--p1ai
 domain:xn----7sbabwulc4b4ag1n.xn--p1ai
 domain:xn----7sbabxppwddzcod5ae0kg.xn--p1ai
+domain:xn----7sbabxuicmverf1jte.xn--p1ai
 domain:xn----7sbaby5be4ape3c.xn--p1ai
 domain:xn----7sbaby7aeaeb5b2a.xn--p1ai
 domain:xn----7sbabyfbq8afh2b1ag3d.xn--p1ai
@@ -4529,6 +4530,7 @@ domain:xn----8sb2achlabalmqd.xn--p1ai
 domain:xn----8sb2acxhefa.xn--p1ai
 domain:xn----8sb2adoabe2apl.xn--p1ai
 domain:xn----8sb2aexd.xn--p1ai
+domain:xn----8sb2afdoke7a8d.xn--p1ai
 domain:xn----8sb2afmbogmk4c.xn--p1ai
 domain:xn----8sb2agdfhqw2h.xn--p1ai
 domain:xn----8sb2alfv.xn--p1ai
@@ -5320,6 +5322,7 @@ domain:xn----8sbn0ahsifd7a5e.xn--p1ai
 domain:xn----8sbn0akybz0e4a.xn--p1ai
 domain:xn----8sbn2ask.xn--p1ai
 domain:xn----8sbn3ajdkd4as.xn--p1ai
+domain:xn----8sbn6agkbjef9a.xn--p1ai
 domain:xn----8sbn6aphbddbl0a.xn--p1ai
 domain:xn----8sbnaarneqwbncfy7l.xn--p1ai
 domain:xn----8sbnabrnzjdmidohc3d4e.xn--p1ai
@@ -9209,6 +9212,7 @@ domain:xn--80aaaaacfz1drfaui3b9dvh.xn--p1ai
 domain:xn--80aaaaafcxbc5abf7aebzhmdib2agkccgezfdk2jvjodsak.xn--p1ai
 domain:xn--80aaaaaidsdcpoa4ab1akjr0dlw7f4a5q.xn--p1ai
 domain:xn--80aaaaaimlaub4ae0cc1blmgn5d9a.xn--p1ai
+domain:xn--80aaaaajlj9bi4alnhpkg7o.xn--p1ai
 domain:xn--80aaaaak0d9aji.xn--p1ai
 domain:xn--80aaaaaklhc4caa7axsm6a.xn--p1ai
 domain:xn--80aaaaamrsdaiaebpackyomekib5clraoe2c2dvj7a.xn--p1ai
@@ -10764,6 +10768,7 @@ domain:xn--80abzgaldcb0bkl.xn--p1ai
 domain:xn--80abzmr.xn--p1ai
 domain:xn--80ac0cc.xn--p1ai
 domain:xn--80ac1abr.xn--p1ai
+domain:xn--80ac1bcbgb9aa.xn--p1ai
 domain:xn--80ac2bhch.xn--p1ai
 domain:xn--80ac3cm.xn--p1ai
 domain:xn--80ac4alocgi1h.xn--p1ai
@@ -12389,6 +12394,7 @@ domain:xn--80awdqo.xn--p1ai
 domain:xn--80aweu2d.xn--p1ai
 domain:xn--80awihff.xn--p1ai
 domain:xn--80axahbbno.xn--p1ai
+domain:xn--80axbaalaq1ah.xn--p1ai
 domain:xn--80axcecfeegn.xn--p1ai
 domain:xn--80axeqj.xn--p1ai
 domain:xn--80axgaaqjw.xn--p1ai
