@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T11:35:43.031190+00:00",
+  "generated_at": "2026-12-29T11:01:27.300547+00:00",
   "sources": {
     "evil_domains": 1697,
     "itdog": 1247,
@@ -8,7 +8,7 @@
     "runetfreedom_antifilter_all": 1978222,
     "runetfreedom_ru_blocked": 79392,
     "russiafancylists_blacklist": 1996366,
-    "russiafancylists_geoblock": 1535
+    "russiafancylists_geoblock": 1536
   },
   "unique_domains": {
     "itdog": 0,
@@ -18,7 +18,7 @@
     "refilter": 0,
     "russiafancylists_blacklist": 14555,
     "evil_domains": 0,
-    "russiafancylists_geoblock": 1535
+    "russiafancylists_geoblock": 1536
   },
   "errors": {},
   "pairwise": [

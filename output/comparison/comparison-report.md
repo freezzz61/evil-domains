@@ -1,6 +1,6 @@
 # evil-domains — source comparison
 
-Generated: 2026-12-28T11:35:43.031190+00:00
+Generated: 2026-12-29T11:01:27.300547+00:00
 
 ## Source statistics
 
@@ -13,7 +13,7 @@ Generated: 2026-12-28T11:35:43.031190+00:00
 | runetfreedom_antifilter_all | 1,978,222 |
 | runetfreedom_ru_blocked | 79,392 |
 | russiafancylists_blacklist | 1,996,366 |
-| russiafancylists_geoblock | 1,535 |
+| russiafancylists_geoblock | 1,536 |
 
 ## Unique domains
 
@@ -26,7 +26,7 @@ Generated: 2026-12-28T11:35:43.031190+00:00
 | runetfreedom_antifilter_all | 0 |
 | runetfreedom_ru_blocked | 0 |
 | russiafancylists_blacklist | 14,555 |
-| russiafancylists_geoblock | 1,535 |
+| russiafancylists_geoblock | 1,536 |
 
 ## Pairwise overlap
 
