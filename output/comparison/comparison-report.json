@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-31T10:59:26.977251+00:00",
+  "generated_at": "2027-01-01T11:09:05.378344+00:00",
   "sources": {
     "evil_domains": 1697,
     "itdog": 1247,
     "refilter": 79263,
     "roscomvpn": 772,
-    "runetfreedom_antifilter_all": 1993471,
+    "runetfreedom_antifilter_all": 1994731,
     "runetfreedom_ru_blocked": 79392,
-    "russiafancylists_blacklist": 2011662,
+    "russiafancylists_blacklist": 2012923,
     "russiafancylists_geoblock": 1536
   },
   "unique_domains": {
@@ -16,7 +16,7 @@
     "runetfreedom_ru_blocked": 0,
     "runetfreedom_antifilter_all": 0,
     "refilter": 0,
-    "russiafancylists_blacklist": 14602,
+    "russiafancylists_blacklist": 14603,
     "evil_domains": 0,
     "russiafancylists_geoblock": 1536
   },
@@ -49,10 +49,10 @@
       "source_a": "itdog",
       "source_b": "runetfreedom_antifilter_all",
       "domains_a": 1247,
-      "domains_b": 1993471,
+      "domains_b": 1994731,
       "intersection": 423,
       "only_a": 824,
-      "only_b": 1993048,
+      "only_b": 1994308,
       "jaccard_percent": 0.02
     },
     {
@@ -71,10 +71,10 @@
       "source_a": "itdog",
       "source_b": "russiafancylists_blacklist",
       "domains_a": 1247,
-      "domains_b": 2011662,
+      "domains_b": 2012923,
       "intersection": 651,
       "only_a": 596,
-      "only_b": 2011011,
+      "only_b": 2012272,
       "jaccard_percent": 0.03
     },
     {
@@ -104,10 +104,10 @@
       "source_a": "roscomvpn",
       "source_b": "runetfreedom_antifilter_all",
       "domains_a": 772,
-      "domains_b": 1993471,
+      "domains_b": 1994731,
       "intersection": 18,
       "only_a": 754,
-      "only_b": 1993453,
+      "only_b": 1994713,
       "jaccard_percent": 0.0
     },
     {
@@ -126,10 +126,10 @@
       "source_a": "roscomvpn",
       "source_b": "russiafancylists_blacklist",
       "domains_a": 772,
-      "domains_b": 2011662,
+      "domains_b": 2012923,
       "intersection": 130,
       "only_a": 642,
-      "only_b": 2011532,
+      "only_b": 2012793,
       "jaccard_percent": 0.01
     },
     {
@@ -148,11 +148,11 @@
       "source_a": "runetfreedom_ru_blocked",
       "source_b": "runetfreedom_antifilter_all",
       "domains_a": 79392,
-      "domains_b": 1993471,
+      "domains_b": 1994731,
       "intersection": 75803,
       "only_a": 3589,
-      "only_b": 1917668,
-      "jaccard_percent": 3.8
+      "only_b": 1918928,
+      "jaccard_percent": 3.79
     },
     {
       "group": "rkn",
@@ -170,11 +170,11 @@
       "source_a": "runetfreedom_ru_blocked",
       "source_b": "russiafancylists_blacklist",
       "domains_a": 79392,
-      "domains_b": 2011662,
+      "domains_b": 2012923,
       "intersection": 79392,
       "only_a": 0,
-      "only_b": 1932270,
-      "jaccard_percent": 3.95
+      "only_b": 1933531,
+      "jaccard_percent": 3.94
     },
     {
       "group": "rkn",
@@ -191,10 +191,10 @@
       "group": "rkn",
       "source_a": "runetfreedom_antifilter_all",
       "source_b": "refilter",
-      "domains_a": 1993471,
+      "domains_a": 1994731,
       "domains_b": 79263,
       "intersection": 75778,
-      "only_a": 1917693,
+      "only_a": 1918953,
       "only_b": 3485,
       "jaccard_percent": 3.79
     },
@@ -202,21 +202,21 @@
       "group": "rkn",
       "source_a": "runetfreedom_antifilter_all",
       "source_b": "russiafancylists_blacklist",
-      "domains_a": 1993471,
-      "domains_b": 2011662,
-      "intersection": 1993471,
+      "domains_a": 1994731,
+      "domains_b": 2012923,
+      "intersection": 1994731,
       "only_a": 0,
-      "only_b": 18191,
+      "only_b": 18192,
       "jaccard_percent": 99.1
     },
     {
       "group": "rkn",
       "source_a": "runetfreedom_antifilter_all",
       "source_b": "evil_domains",
-      "domains_a": 1993471,
+      "domains_a": 1994731,
       "domains_b": 1697,
       "intersection": 429,
-      "only_a": 1993042,
+      "only_a": 1994302,
       "only_b": 1268,
       "jaccard_percent": 0.02
     },
@@ -225,10 +225,10 @@
       "source_a": "refilter",
       "source_b": "russiafancylists_blacklist",
       "domains_a": 79263,
-      "domains_b": 2011662,
+      "domains_b": 2012923,
       "intersection": 79263,
       "only_a": 0,
-      "only_b": 1932399,
+      "only_b": 1933660,
       "jaccard_percent": 3.94
     },
     {
@@ -246,10 +246,10 @@
       "group": "rkn",
       "source_a": "russiafancylists_blacklist",
       "source_b": "evil_domains",
-      "domains_a": 2011662,
+      "domains_a": 2012923,
       "domains_b": 1697,
       "intersection": 699,
-      "only_a": 2010963,
+      "only_a": 2012224,
       "only_b": 998,
       "jaccard_percent": 0.03
     }
